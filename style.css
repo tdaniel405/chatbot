@@ -1,0 +1,178 @@
+ * {
+    margin: 0;
+    padding: 0;
+}
+
+/* ai project images */
+/* https://www.freepik.com*/
+/* https://www.presentationgo.com/terms-conditions/ai-images-license/ 
+
+img {
+    vertical-align: middle; /* or top/bottom 
+}
+
+
+img,
+.text-container {
+    margin: 0;
+    padding: 0;
+}
+*/
+
+
+
+
+nav{
+    display: flex;
+    justify-content: space-around;
+     background-color: rgb(30, 2, 52); 
+    background-image: linear-gradient(to right, rgb(47, 118, 82), rgb(66, 89, 125), rgb(132, 124, 127));
+    color: #ffbe0b;
+    font-weight: bolder;
+    padding: 10px 0;
+}
+
+.logo{ 
+    font-size: 22px;
+    font-weight: bolder;
+     font-family: "Playwrite AU QLD", cursive;
+}
+
+nav ul{
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+
+nav ul li{
+    list-style-type: none;
+    font-size: 18px;
+    font-family: "Roboto", sans-serif;
+}
+
+.hero{
+    background-image: linear-gradient(to right, #800f2f, #dda15e, #6f1d1b);
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: medium;
+    color: aliceblue;
+    font-family: "Roboto", sans-serif;
+
+}
+
+.hero-right img{
+    border-radius: 14px;
+}
+
+.hero-left .one{
+    font-size: 50px;
+    color:#382005;
+    font-weight: bolder;
+
+}
+
+.hero-left .two{
+    color:#382005;
+    font-size: 30px;
+    font-weight: bolder;
+    
+}
+
+.bold{
+    font-weight: bold;
+}
+
+img {
+  width: 200px;
+  height: 200px;
+}
+
+.projects {
+  display: inline-block;
+  justify-content:flex-start;
+  align-items:flex-start;
+ 
+
+}
+body{
+
+  background-color: black;
+}
+
+.project{
+display: flex;
+align-items: center;
+font-family: "Roboto", sans-serif;
+background-image: linear-gradient(to right, #800f2f, #dda15e, #6f1d1b);
+}
+
+.clear {
+  clear: both;  /* Clearfix is often needed to prevent layout issues with floated elements */
+}
+
+.project-image img {
+  width: 50vw;
+  height: 50vw;
+  display: block;
+
+  
+}
+
+img,
+.text-container {
+    display:inline-flex;
+    border-radius: 0;
+}
+
+
+ 
+
+.project-info{
+  display: flex;
+  background-image: linear-gradient(to right, #800f2f, #6f1d1b); 
+  padding: 12px;
+
+  
+
+}
+ .project-info .text  {
+  color: wheat;
+  font-size: 27px;
+  padding: 10px 0;
+  font-weight: bolder;
+
+}
+
+.project-info p{
+
+     padding: 12px 0;
+}
+
+
+
+
+.btn{
+    background-image: linear-gradient(to right, #d81b1b, #6f1d1b) ;
+    color:#fcbf49;
+    padding: 4px 6px;
+    margin: 0 2px;
+    border: 2px solid #6f1d1b;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 18px;
+    /* font-weight: bolder; */
+}
+.button-container{
+    padding: 9px 0;
+}
+ .footer, p, a{
+    color: wheat;
+    float: right;
+} 
+
+.row-reverse{
+  flex-direction:row-reverse;
+
+}
